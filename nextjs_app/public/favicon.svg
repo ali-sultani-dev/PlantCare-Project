@@ -1,0 +1,16 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Plant pot -->
+  <rect x="12" y="20" width="8" height="6" rx="1" fill="#8B4513"/>
+  
+  <!-- Plant stem -->
+  <rect x="15.5" y="8" width="1" height="12" fill="#228B22"/>
+  
+  <!-- Plant leaves -->
+  <ellipse cx="13" cy="10" rx="3" ry="2" fill="#32CD32" transform="rotate(-30 13 10)"/>
+  <ellipse cx="19" cy="10" rx="3" ry="2" fill="#32CD32" transform="rotate(30 19 10)"/>
+  <ellipse cx="16" cy="7" rx="2.5" ry="1.5" fill="#228B22"/>
+  
+  <!-- Small decorative dots -->
+  <circle cx="14" cy="6" r="0.5" fill="#90EE90"/>
+  <circle cx="18" cy="6" r="0.5" fill="#90EE90"/>
+</svg>
